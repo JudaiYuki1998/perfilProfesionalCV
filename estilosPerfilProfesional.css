@@ -1,0 +1,16 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info {
+    max-width: 70%;
+}
+
+header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 5%;
+    object-fit: cover; /* evita que se deforme */
+}

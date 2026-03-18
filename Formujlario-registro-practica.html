@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="Formulario Práctica " content=" ejercicio propuesto por la ia">
+    <meta name="viewport" content="device-width,initial-scale=1.0">
+    <title> Formulario de Registro</title>
+</head>
+
+<body>
+    <header>
+        <h1>Formulario de registro</h1>
+    </header>
+
+    <main>
+        <form>
+            <fieldset>
+                <legend>
+                    Información Personal
+                </legend>
+                <div>
+                    <label for="nombrecompleto">
+                        Nombre completo:
+                    </label>
+                    <br>
+                    <input type="text" placeholder="Escribe tú nombre" id="nombrecompleto" name="nombrecompleto">
+                </div>
+                <br>
+                <div>
+                    <label for="correo">
+                        Correo electrónico:
+                    </label>
+                    <br>
+                    <input type="email" placeholder="ejemplo@email.com" id="correo" name="correo">
+                </div>
+                <br>
+                <div>
+                    <label for="clave">
+                        Contraseña:
+                    </label>
+                    <br>
+                    <input type="password" id="clave" name="clave">
+                </div>
+                <br>
+                <div>
+                    <label for="edad">
+                        Edad:
+                    </label>
+                    <br>
+                    <input type="number" id="edad" name="edad">
+                </div>
+                <br>
+                <div>
+                    <label>
+                        Género:
+                    </label>
+                    <br>
+                    <label for="hombre">
+                        Hombre
+                    </label>
+                    <input id="hombre" type="radio" name="genero" value="Hombre">
+                    <label for="mujer">
+                        Mujer
+                    </label>
+                    <input id="mujer" type="radio" name="genero" value="Mujer">
+                </div>
+                <br>
+                <div>
+                    <label for="fechaNacimiento">
+                        Fecha de nacimiento:
+                    </label>
+                    <input type="date" id="fechaNacimiento" name="fechaNacimiento">
+                </div>
+                <br>
+                <div>
+                    <label>Intereses:</label>
+                    <br>
+                    <input id="programacion" type="checkbox" name="interes" value="programacion">
+                    <label for="programacion">Programación</label>
+                    <br>
+                    <input id="tecnologia" type="checkbox" name="interes" value="tecnologia">
+                    <label for="tecnologia">Tecnología</label>
+                    <br>
+                    <input id="juegos" type="checkbox" name="interes" value="videojuego">
+                    <label for="juegos">Juegos de videos</label>
+                </div>
+                <br>
+                <div>
+                    <label>
+                        País:
+                    </label>
+                    <select id="paises" name="paises">
+                        <option value="ecuador">
+                            Ecuador
+                        </option>
+                        <option value="venezuela">
+                            Venezuela
+                        </option>
+                        <option value="argentina">
+                            Argentina
+                        </option>
+                    </select>
+                </div>
+                <br>
+                    <div>
+                        <label> Comentarios:</label>
+                        <br>
+                        <textarea id="comentario" name="comentario" rows="4" cols="40"></textarea>
+                    </div>
+                <input type="submit" id="envio" name="envio" value="Enviar">
+
+
+                <input type="reset" id="limpiar" name="limpiar" value="limpiar">
+
+
+
+
+            </fieldset>
+        </form>
+    </main>
+</body>
+
+</html>
