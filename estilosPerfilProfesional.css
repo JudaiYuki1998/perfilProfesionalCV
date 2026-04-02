@@ -6,11 +6,34 @@ header {
 
 .info {
     max-width: 70%;
+    text-align: center;
+    margin-left: 150px;
 }
 
 header img {
     width: 120px;
     height: 120px;
-    border-radius: 5%;
+    border: 5px solid black;
     object-fit: cover; /* evita que se deforme */
+}
+#nombrePostulante{
+    color: blue;
+    
+}
+.tituloSecundario{
+    color: blue;
+}
+.tituloTerciario{
+    color: blue;
+}
+.habilidades{
+    font-weight: bold;
+}
+.tiempo{
+    
+    text-align: end;
+    font-weight: bold;
+    text-transform: capitalize;
+    
+    
 }
