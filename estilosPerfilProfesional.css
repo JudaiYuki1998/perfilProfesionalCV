@@ -7,7 +7,7 @@ header {
 .info {
     max-width: 70%;
     text-align: center;
-    margin-left: 150px;
+    margin: 0 auto ;
 }
 
 header img {
@@ -15,6 +15,8 @@ header img {
     height: 120px;
     border: 5px solid black;
     object-fit: cover; /* evita que se deforme */
+    text-align: right;
+    
 }
 #nombrePostulante{
     color: blue;
@@ -27,13 +29,13 @@ header img {
     color: blue;
 }
 .habilidades{
-    font-weight: bold;
+    font-weight: bold; /* negrita */
 }
 .tiempo{
     
     text-align: end;
-    font-weight: bold;
+    font-weight: bold; /* negrita */
     text-transform: capitalize;
-    
-    
+    text-align-last: right;
+
 }
